@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "LaTeX for X",
+  "version": "1.0",
+  "description": "Renders LaTeX math expressions in X/Twitter tweets",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://x.com/*", "*://twitter.com/*"],
+      "js": ["katex.min.js", "content.js"],
+      "css": ["katex.min.css"]
+    }
+  ]
+}
